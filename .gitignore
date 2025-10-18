@@ -1,0 +1,5 @@
+.venv
+models
+test_images
+results
+custom_digits
